@@ -1,0 +1,17 @@
+.bagel-fat-one-regular {
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+ul{
+    list-style-type: decimal;
+}
+
+body{
+    background-color: rgb(255, 219, 229);
+    color: rgb(175, 170, 231);
+}
+h1{
+    font-family: "Bagel Fat One", system-ui;
+}
